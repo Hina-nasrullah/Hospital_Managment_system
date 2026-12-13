@@ -1,43 +1,37 @@
-# Hospital_Managment_system
-Hospital Management System _computer Network semester project
-Hospital Management System
+# Hospital Management System
 
-Project Introduction
+**Computer Networks Semester Project**  
+**Student:** Hina Nasrullah  
+**Department:** IT Department  
+**Tool:** Cisco Packet Tracer
 
-Hospital Management System is a semester project developed using Cisco Packet Tracer. It represents a hospital network environment and demonstrates communication between different departments.
+## Project Overview
+This repository contains the Cisco Packet Tracer simulation file and documentation for a Hospital Management System network infrastructure project.
 
-Project Features
+> This is a computer-network simulation project, not a standalone hospital records or billing application.
 
-- Hospital network design
-- Department connectivity
-- Network communication
-- Device configuration
-- Network management
+## Repository Contents
+- `Hospital-Management-System.pkt` — Cisco Packet Tracer project file (rename your uploaded `.pkt` file to this name if desired).
+- `Hospital-Management-System-Documentation.pdf` — project documentation.
+- `Hospital-Management-System-Documentation.docx` — editable documentation.
+- `Screenshots/` — add genuine screenshots of the topology, configurations and tests.
 
-Tools and Technologies
+## Main Topics Covered
+The project checklist covers network design, basic device settings and SSH, VLANs, access and trunk ports, switchport security, IP addressing and subnetting, OSPF, static addressing for server-room devices, DHCP, inter-VLAN routing and DHCP helper addressing, wireless networking, site-to-site IPsec VPN, a default static route, PAT and ACLs.
 
-- Cisco Packet Tracer
+**Important:** The exact devices, addresses, VLAN IDs, interface numbers and test outcomes must be checked in the `.pkt` file. This README does not claim that every checklist item is configured or successfully tested.
 
-Installation and Setup
-
+## Installation and Setup
 1. Install Cisco Packet Tracer.
-2. Download the Hospital Management System ".pkt" file from this repository.
+2. Download the `.pkt` file from this repository.
 3. Open Cisco Packet Tracer.
-4. Open the downloaded project file.
-5. Explore the network topology and configurations.
+4. Select **File → Open** and choose the downloaded project file.
+5. Wait for the network topology to load.
+6. Inspect device configurations and run the relevant connectivity tests.
 
-How to Run
+## Verification
+Record only results that you personally verify in Packet Tracer. Add screenshots of the topology and successful tests to the `Screenshots/` folder.
 
-Open the ".pkt" file in Cisco Packet Tracer and inspect the network.
-
-Author Information
-
-Student Name: Hina Nasrullah
-
-Project: Hospital Management System
-
-Signature: Hina Nasrullah
-
-Department: IT Department
-
-Semester Project
+## Author
+**Hina Nasrullah**  
+**Signature:** Hina Nasrullah
